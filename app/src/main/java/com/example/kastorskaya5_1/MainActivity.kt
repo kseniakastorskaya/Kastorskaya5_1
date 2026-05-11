@@ -225,7 +225,7 @@ class MainActivity : AppCompatActivity() {
             if (file.delete()) {
                 editFileOutput.setText("")
                 textStatus.text = "Файл удален: ${file.name}"
-                Toast.makeText(this, "File deleted", Toast.LENGTH_SHORT).show()
+                Toast.makeText(this, "Файл удален", Toast.LENGTH_SHORT).show()
             } else {
                 textStatus.text = "Не удалось удалить файл"
                 Toast.makeText(this, "Ошибка удаления", Toast.LENGTH_SHORT).show()
