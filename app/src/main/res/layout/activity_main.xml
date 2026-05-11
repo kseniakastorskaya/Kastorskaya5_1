@@ -1,15 +1,20 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
-    xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
-    android:padding="16dp"
-    tools:context=".MainActivity">
+    android:padding="16dp">
 
     <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Приложение А: Работа с файлами"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_marginTop="10dp"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="Введите название файла" />
@@ -28,14 +33,14 @@
         android:id="@+id/editFileContent"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:hint="Содержимое файла" />
+        android:hint="Введите текст..."
+        android:minLines="2" />
 
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:orientation="horizontal"
-        android:layout_marginTop="10dp"
-        android:weightSum="3">
+        android:layout_marginTop="10dp">
 
         <Button
             android:id="@+id/btnSave"
@@ -76,8 +81,17 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:inputType="none"
-        android:minLines="3"
+        android:minLines="4"
         android:gravity="top"
-        android:hint="Здесь должно быть содержимое файла" />
+        android:background="#F5F5F5"
+        android:hint="Содержимое файла будет здесь..." />
 
+    <TextView
+        android:id="@+id/textStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:background="#F0F0F0"
+        android:padding="10dp"
+        android:text="Статус: ожидание действий" />
 </LinearLayout>
